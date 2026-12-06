@@ -15,8 +15,11 @@
 
 ## External submission gates
 
-- [ ] Verify Hack2Skill allows a separate entry for ShiftRelay. The signed-in dashboard shows Team BOSS AI and the existing submission is tied to VaakFlow. The current prototype form requires a video and a build-journey link; those are missing. Do not edit or submit over that record.
+- [ ] Verify Hack2Skill allows a separate entry for ShiftRelay. The signed-in dashboard shows Team BOSS AI and the existing submission is tied to VaakFlow. The current prototype form is tied to that team and requires a prototype brief, working prototype URL, public repository, demo video, build-journey URL, and deck. The existing page shows the first three and deck as required inputs; do not edit or submit over that record.
 - [x] Publish the standalone ShiftRelay repo and GitHub Pages demo after reviewing the project for credentials/private content. This is separate from the existing VaakFlow entry.
+  - Prototype: https://ytamilboys-code.github.io/shiftrelay/
+  - Public repository: https://github.com/ytamilboys-code/shiftrelay
+  - Deck: `ShiftRelay_Deck.pdf` (7.1 KB; limit 5 MB).
 - [ ] Create and verify a real demo video URL and a real build-journey social-post URL. Neither asset is included; do not invent links.
 - [ ] Review the event's current form requirements and make sure each required asset is real and reachable.
 - [ ] Only then complete a separate ShiftRelay entry, if the platform permits it. Do not make a final submission with missing mandatory assets or by overwriting the existing entry.

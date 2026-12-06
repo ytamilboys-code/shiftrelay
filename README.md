@@ -8,6 +8,8 @@ ShiftRelay is a mobile-first, bilingual (English / தமிழ்) shift handov
 
 GitHub Pages: https://ytamilboys-code.github.io/shiftrelay/
 
+Public repository: https://github.com/ytamilboys-code/shiftrelay
+
 ## Run the demo
 
 Open `index.html` in a modern browser, or serve this folder with any static web server. No dependencies or build step are required. Try the sample note, toggle the plan, switch languages, review the proposed handover, confirm it, then try Copy summary or Share handover.
